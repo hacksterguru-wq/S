@@ -76,6 +76,7 @@ function App() {
     return bestScore >= 0.45 ? bestMatch : null;
   };
   const sideItems = Object.keys(modules)
+    .filter(k => normalizeKey(getFileStem(k)) !== 'note')
     .map(k => {
       const mod = modules[k];
       const src = mod.default || mod;

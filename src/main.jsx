@@ -135,7 +135,7 @@ function App() {
     null;
   const currentSong = favoriteSongs[currentSongIndex];
   const previewSong = favoriteSongs[currentSongPreviewIndex];
-  const viewsPasswordHint = '0409';
+  const viewsPasswordHint = '0904';
   const viewNote = `I know this might come as a surprise, and maybe you're not ready for something like this, but I wanted to be honest about how I feel.
 
 I honestly don't know when I started liking you. All I know is that whenever we talk whether it's on a call or even through a simple text I feel genuinely happy. We don't talk that often (waise toh kam hi baat hoti hai), but whenever your message pops up, it automatically brings a smile to my face.

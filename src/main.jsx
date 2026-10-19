@@ -1,5 +1,6 @@
 import React, { useEffect, useState, useRef } from 'react';
 import ReactDOM from 'react-dom/client';
+import { Analytics } from '@vercel/analytics/react';
 import './styles.css';
 
 function App() {
@@ -605,6 +606,7 @@ Take your time. There's no pressure to reply immediately. I just wanted to be ho
           </form>
         </div>
       ) : null}
+      <Analytics />
     </main>
   );
 }
